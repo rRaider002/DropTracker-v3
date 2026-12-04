@@ -32,6 +32,7 @@ public final class Mobs {
 
     private static final Map<String, LivingEntity> cache = new HashMap<>();
     private static Object level;
+    private static int nextId = -2_000_000;
     private static final java.util.Set<String> logged = new java.util.HashSet<>();
 
     private static void fail(String what, Throwable t) {
@@ -50,7 +51,10 @@ public final class Mobs {
                 logged.add("created " + s);
                 EntityType<?> type = BuiltInRegistries.ENTITY_TYPE.getValue(Identifier.withDefaultNamespace(TYPES.get(s)));
                 var made = type.create(mc.level, EntitySpawnReason.LOAD);
-                if (made instanceof LivingEntity l) return l;
+                if (made instanceof LivingEntity l) {
+                    l.setId(nextId--); // rendering needs an id; negative ones never clash with real entities
+                    return l;
+                }
                 fail("create " + s + " returned " + made, null);
                 return null;
             } catch (Throwable e) {
