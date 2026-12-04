@@ -1,0 +1,2331 @@
+[
+{
+"category": "Slayers",
+"source": "Revenant Horror",
+"name": "Smite 6",
+"trigger": "slayer:revenant",
+"rate": 0.25,
+"oldRate": 0.4
+},
+{
+"category": "Slayers",
+"source": "Revenant Horror",
+"name": "Beheaded Horror",
+"trigger": "slayer:revenant",
+"rate": 0.1,
+"oldRate": 0.158
+},
+{
+"category": "Slayers",
+"source": "Revenant Horror",
+"name": "Revenant Catalyst",
+"trigger": "slayer:revenant",
+"rate": 0.5,
+"oldRate": 0.99
+},
+{
+"category": "Slayers",
+"source": "Revenant Horror",
+"name": "Snake Rune",
+"trigger": "slayer:revenant",
+"rate": 0.15,
+"oldRate": 0.148
+},
+{
+"category": "Slayers",
+"source": "Revenant Horror",
+"name": "Festering Maggot",
+"trigger": "slayer:revenant",
+"rate": 0.1,
+"oldRate": 0.148
+},
+{
+"category": "Slayers",
+"source": "Revenant Horror",
+"name": "Scythe Blade",
+"trigger": "slayer:revenant",
+"rate": 0.2,
+"oldRate": 0.118
+},
+{
+"category": "Slayers",
+"source": "Revenant Horror",
+"name": "Severed Hand",
+"trigger": "slayer:revenant",
+"rate": 0.075,
+"oldRate": 0.048
+},
+{
+"category": "Slayers",
+"source": "Revenant Horror",
+"name": "Shredded Sinew",
+"trigger": "slayer:revenant",
+"rate": 0.1,
+"oldRate": 0.055
+},
+{
+"category": "Slayers",
+"source": "Revenant Horror",
+"name": "Warden Heart",
+"trigger": "slayer:revenant",
+"rate": 0.02,
+"oldRate": 0.014
+},
+{
+"category": "Slayers",
+"source": "Tarantula Broodfather",
+"name": "Darkness Within Rune",
+"trigger": "slayer:tarantula",
+"rate": 0.25,
+"oldRate": 0.39
+},
+{
+"category": "Slayers",
+"source": "Tarantula Broodfather",
+"name": "Bane of Arthropods 6",
+"trigger": "slayer:tarantula",
+"rate": 0.25,
+"oldRate": 0.21
+},
+{
+"category": "Slayers",
+"source": "Tarantula Broodfather",
+"name": "Tarantula Catalyst",
+"trigger": "slayer:tarantula",
+"rate": 0.5,
+"oldRate": 0.25
+},
+{
+"category": "Slayers",
+"source": "Tarantula Broodfather",
+"name": "Fly Swatter",
+"trigger": "slayer:tarantula",
+"rate": 0.25,
+"oldRate": 0.08
+},
+{
+"category": "Slayers",
+"source": "Tarantula Broodfather",
+"name": "Vial of Venom",
+"trigger": "slayer:tarantula",
+"rate": 0.1,
+"oldRate": 0.08
+},
+{
+"category": "Slayers",
+"source": "Tarantula Broodfather",
+"name": "Tarantula Talisman",
+"trigger": "slayer:tarantula",
+"rate": 0.25,
+"oldRate": 0.08
+},
+{
+"category": "Slayers",
+"source": "Tarantula Broodfather",
+"name": "Digested Mosquito",
+"trigger": "slayer:tarantula",
+"rate": 0.1,
+"oldRate": 0.06
+},
+{
+"category": "Slayers",
+"source": "Tarantula Broodfather",
+"name": "Shriveled Wasp",
+"trigger": "slayer:tarantula",
+"rate": 0.2,
+"oldRate": 0.1
+},
+{
+"category": "Slayers",
+"source": "Tarantula Broodfather",
+"name": "Ensnared Snail",
+"trigger": "slayer:tarantula",
+"rate": 0.075,
+"oldRate": 0.06
+},
+{
+"category": "Slayers",
+"source": "Tarantula Broodfather",
+"name": "Primordial Eye",
+"trigger": "slayer:tarantula",
+"rate": 0.02,
+"oldRate": 0.02
+},
+{
+"category": "Slayers",
+"source": "Sven Packmaster",
+"name": "Critical 6",
+"trigger": "slayer:sven",
+"rate": 0.5,
+"oldRate": 0.41
+},
+{
+"category": "Slayers",
+"source": "Sven Packmaster",
+"name": "Furball",
+"trigger": "slayer:sven",
+"rate": 1,
+"oldRate": 0.82
+},
+{
+"category": "Slayers",
+"source": "Sven Packmaster",
+"name": "Red Claw Egg",
+"trigger": "slayer:sven",
+"rate": 0.2,
+"oldRate": 0.04
+},
+{
+"category": "Slayers",
+"source": "Sven Packmaster",
+"name": "Couture Rune",
+"trigger": "slayer:sven",
+"rate": 0.15,
+"oldRate": 0.24
+},
+{
+"category": "Slayers",
+"source": "Sven Packmaster",
+"name": "Grizzly Salmon",
+"trigger": "slayer:sven",
+"rate": 0.1,
+"oldRate": 0.06
+},
+{
+"category": "Slayers",
+"source": "Sven Packmaster",
+"name": "Overflux Capacitor",
+"trigger": "slayer:sven",
+"rate": 0.075,
+"oldRate": 0.04
+},
+{
+"category": "Slayers",
+"source": "Voidgloom Seraph",
+"name": "Summoning Eye",
+"trigger": "slayer:voidgloom",
+"rate": 0.67
+},
+{
+"category": "Slayers",
+"source": "Voidgloom Seraph",
+"name": "Pocket Espresso Machine",
+"trigger": "slayer:voidgloom",
+"rate": 0.39
+},
+{
+"category": "Slayers",
+"source": "Voidgloom Seraph",
+"name": "End Rune",
+"trigger": "slayer:voidgloom",
+"rate": 0.7
+},
+{
+"category": "Slayers",
+"source": "Voidgloom Seraph",
+"name": "Handy Blood Chalice",
+"trigger": "slayer:voidgloom",
+"rate": 0.18
+},
+{
+"category": "Slayers",
+"source": "Voidgloom Seraph",
+"name": "Sinful Dice",
+"trigger": "slayer:voidgloom",
+"rate": 0.46
+},
+{
+"category": "Slayers",
+"source": "Voidgloom Seraph",
+"name": "Exceedingly Rare Ender Artifact Upgrader",
+"trigger": "slayer:voidgloom",
+"rate": 0.03
+},
+{
+"category": "Slayers",
+"source": "Voidgloom Seraph",
+"name": "Void Conqueror Enderman Skin",
+"trigger": "slayer:voidgloom",
+"rate": 0.18
+},
+{
+"category": "Slayers",
+"source": "Voidgloom Seraph",
+"name": "Etherwarp Merger",
+"trigger": "slayer:voidgloom",
+"rate": 0.42
+},
+{
+"category": "Slayers",
+"source": "Voidgloom Seraph",
+"name": "Judgement Core",
+"trigger": "slayer:voidgloom",
+"rate": 0.06
+},
+{
+"category": "Slayers",
+"source": "Voidgloom Seraph",
+"name": "Enchant Rune",
+"trigger": "slayer:voidgloom",
+"rate": 0.05
+},
+{
+"category": "Slayers",
+"source": "Voidgloom Seraph",
+"name": "Endstone Idol",
+"trigger": "slayer:voidgloom",
+"rate": 0.01
+},
+{
+"category": "Slayers",
+"source": "Inferno Demonlord",
+"name": "Archfiend Dice",
+"trigger": "slayer:inferno",
+"rate": 1.16
+},
+{
+"category": "Slayers",
+"source": "Inferno Demonlord",
+"name": "Fire Aspect 3",
+"trigger": "slayer:inferno",
+"rate": 1.32
+},
+{
+"category": "Slayers",
+"source": "Inferno Demonlord",
+"name": "Fiery Burst Rune",
+"trigger": "slayer:inferno",
+"rate": 0.21
+},
+{
+"category": "Slayers",
+"source": "Inferno Demonlord",
+"name": "Duplex 1",
+"trigger": "slayer:inferno",
+"rate": 1.84
+},
+{
+"category": "Slayers",
+"source": "Inferno Demonlord",
+"name": "High Class Archfiend Dice",
+"trigger": "slayer:inferno",
+"rate": 0.26
+},
+{
+"category": "Slayers",
+"source": "Inferno Demonlord",
+"name": "Wilson's Engineering Plans",
+"trigger": "slayer:inferno",
+"rate": 0.09
+},
+{
+"category": "Slayers",
+"source": "Inferno Demonlord",
+"name": "Subzero Inverter",
+"trigger": "slayer:inferno",
+"rate": 0.09
+},
+{
+"category": "Dungeons",
+"source": "Misc",
+"name": "Master Skull Tier 1",
+"trigger": "floor:any"
+},
+{
+"category": "Dungeons",
+"source": "Misc",
+"name": "Master Skull Tier 2",
+"trigger": "floor:any"
+},
+{
+"category": "Dungeons",
+"source": "Misc",
+"name": "Master Skull Tier 3",
+"trigger": "floor:any"
+},
+{
+"category": "Dungeons",
+"source": "Misc",
+"name": "Master Skull Tier 4",
+"trigger": "floor:any"
+},
+{
+"category": "Dungeons",
+"source": "Misc",
+"name": "Master Skull Tier 5",
+"trigger": "floor:any"
+},
+{
+"category": "Dungeons",
+"source": "Misc",
+"name": "Recombobulator",
+"trigger": "floor:any"
+},
+{
+"category": "Dungeons",
+"source": "Misc",
+"name": "Fuming Potato Book",
+"trigger": "floor:any"
+},
+{
+"category": "Dungeons",
+"source": "Dungeons",
+"name": "Treasure Talisman",
+"trigger": "floor:any"
+},
+{
+"category": "Dungeons",
+"source": "Dungeons",
+"name": "Diamond Atom",
+"trigger": "floor:any",
+"rate": 0.1
+},
+{
+"category": "Dungeons",
+"source": "Dungeons",
+"name": "Midas Jewel",
+"trigger": "floor:any",
+"rate": 1.0
+},
+{
+"category": "Dungeons",
+"source": "Dungeons",
+"name": "Ice Spray Wand",
+"trigger": "floor:any",
+"rate": 0.5
+},
+{
+"category": "Dungeons",
+"source": "Floor 1",
+"name": "Red Nose",
+"trigger": "floor:1",
+"rate": 8.0893
+},
+{
+"category": "Dungeons",
+"source": "Floor 1",
+"name": "Balloon Snake",
+"trigger": "floor:1",
+"rate": 10.8403
+},
+{
+"category": "Dungeons",
+"source": "Floor 1",
+"name": "Bonzo's Mask",
+"trigger": "floor:1",
+"rate": 6.4354
+},
+{
+"category": "Dungeons",
+"source": "Floor 1",
+"name": "Bonzo's Staff",
+"trigger": "floor:1",
+"rate": 1.8525
+},
+{
+"category": "Dungeons",
+"source": "Floor 2",
+"name": "Adaptive Blade",
+"trigger": "floor:2",
+"rate": 6.0688
+},
+{
+"category": "Dungeons",
+"source": "Floor 2",
+"name": "Adaptive Belt",
+"trigger": "floor:2",
+"rate": 9.7466
+},
+{
+"category": "Dungeons",
+"source": "Floor 2",
+"name": "Red Scarf",
+"trigger": "floor:2",
+"rate": 3.663
+},
+{
+"category": "Dungeons",
+"source": "Floor 2",
+"name": "Scarf's Studies",
+"trigger": "floor:2",
+"rate": 18.1082
+},
+{
+"category": "Dungeons",
+"source": "Floor 3",
+"name": "First Master Star",
+"trigger": "floor:3",
+"rate": 4.4899
+},
+{
+"category": "Dungeons",
+"source": "Floor 3",
+"name": "Adaptive Chestplate",
+"trigger": "floor:3",
+"rate": 2.369
+},
+{
+"category": "Dungeons",
+"source": "Floor 3",
+"name": "Adaptive Leggings",
+"trigger": "floor:3",
+"rate": 3.1119
+},
+{
+"category": "Dungeons",
+"source": "Floor 3",
+"name": "Adaptive Helmet",
+"trigger": "floor:3",
+"rate": 6.851
+},
+{
+"category": "Dungeons",
+"source": "Floor 3",
+"name": "Adaptive Boots",
+"trigger": "floor:3",
+"rate": 7.2512
+},
+{
+"category": "Dungeons",
+"source": "Floor 3",
+"name": "Suspicious Vial",
+"trigger": "floor:3",
+"rate": 18.1307
+},
+{
+"category": "Dungeons",
+"source": "Floor 3",
+"name": "Necromancer's Brooch",
+"trigger": "floor:3",
+"rate": 17.8872
+},
+{
+"category": "Dungeons",
+"source": "Floor 4",
+"name": "Second Master Star",
+"trigger": "floor:4",
+"rate": 4.8989
+},
+{
+"category": "Dungeons",
+"source": "Floor 4",
+"name": "Spirit Mask",
+"trigger": "floor:4",
+"rate": 0.6124
+},
+{
+"category": "Dungeons",
+"source": "Floor 4",
+"name": "Spirit Boots",
+"trigger": "floor:4",
+"rate": 2.4506
+},
+{
+"category": "Dungeons",
+"source": "Floor 4",
+"name": "Spirit Shortbow",
+"trigger": "floor:4",
+"rate": 2.4506
+},
+{
+"category": "Dungeons",
+"source": "Floor 4",
+"name": "Spirit Sword",
+"trigger": "floor:4",
+"rate": 2.4506
+},
+{
+"category": "Dungeons",
+"source": "Floor 4",
+"name": "Spirit Wing",
+"trigger": "floor:4",
+"rate": 4.984
+},
+{
+"category": "Dungeons",
+"source": "Floor 4",
+"name": "Spirit Bone",
+"trigger": "floor:4",
+"rate": 5.8589
+},
+{
+"category": "Dungeons",
+"source": "Floor 4",
+"name": "Spirit Pet",
+"trigger": "floor:4",
+"rate": 7.1466
+},
+{
+"category": "Dungeons",
+"source": "Floor 4",
+"name": "Spirit Stone",
+"trigger": "floor:4",
+"rate": 7.1466
+},
+{
+"category": "Dungeons",
+"source": "Floor 5",
+"name": "Shadow Fury",
+"trigger": "floor:5",
+"rate": 0.4702
+},
+{
+"category": "Dungeons",
+"source": "Floor 5",
+"name": "Last Breath",
+"trigger": "floor:5",
+"rate": 0.4704
+},
+{
+"category": "Dungeons",
+"source": "Floor 5",
+"name": "Shadow Assassin Chestplate",
+"trigger": "floor:5",
+"rate": 1.0445
+},
+{
+"category": "Dungeons",
+"source": "Floor 5",
+"name": "Livid Dagger",
+"trigger": "floor:5",
+"rate": 2.3356
+},
+{
+"category": "Dungeons",
+"source": "Floor 5",
+"name": "Third Master Star",
+"trigger": "floor:5",
+"rate": 1.1678
+},
+{
+"category": "Dungeons",
+"source": "Floor 5",
+"name": "Shadow Assassin Cloak",
+"trigger": "floor:5",
+"rate": 3.3889
+},
+{
+"category": "Dungeons",
+"source": "Floor 5",
+"name": "Shadow Assassin Leggings",
+"trigger": "floor:5",
+"rate": 3.3889
+},
+{
+"category": "Dungeons",
+"source": "Floor 5",
+"name": "Warped Stone",
+"trigger": "floor:5",
+"rate": 1.3556
+},
+{
+"category": "Dungeons",
+"source": "Floor 5",
+"name": "Shadow Assassin Helmet",
+"trigger": "floor:5",
+"rate": 7.4665
+},
+{
+"category": "Dungeons",
+"source": "Floor 5",
+"name": "Shadow Assassin Boots",
+"trigger": "floor:5",
+"rate": 12.5377
+},
+{
+"category": "Dungeons",
+"source": "Floor 5",
+"name": "Legion 1",
+"trigger": "floor:5",
+"rate": 17.7685
+},
+{
+"category": "Dungeons",
+"source": "Floor 5",
+"name": "Overload 1",
+"trigger": "floor:5",
+"rate": 17.7685
+},
+{
+"category": "Dungeons",
+"source": "Floor 5",
+"name": "Dark Orb",
+"trigger": "floor:5",
+"rate": 26.8019
+},
+{
+"category": "Dungeons",
+"source": "Floor 6",
+"name": "Precursor Eye",
+"trigger": "floor:6",
+"rate": 0.1983
+},
+{
+"category": "Dungeons",
+"source": "Floor 6",
+"name": "Giant's Sword",
+"trigger": "floor:6",
+"rate": 0.4007
+},
+{
+"category": "Dungeons",
+"source": "Floor 6",
+"name": "Necromancer Lord Chestplate",
+"trigger": "floor:6",
+"rate": 0.5753
+},
+{
+"category": "Dungeons",
+"source": "Floor 6",
+"name": "Fourth Master Star",
+"trigger": "floor:6",
+"rate": 0.7192
+},
+{
+"category": "Dungeons",
+"source": "Floor 6",
+"name": "Summoning Ring",
+"trigger": "floor:6",
+"rate": 0.7192
+},
+{
+"category": "Dungeons",
+"source": "Floor 6",
+"name": "Fel Skull",
+"trigger": "floor:6",
+"rate": 1.2889
+},
+{
+"category": "Dungeons",
+"source": "Floor 6",
+"name": "Necromancer Lord Leggings",
+"trigger": "floor:6",
+"rate": 2.8956
+},
+{
+"category": "Dungeons",
+"source": "Floor 6",
+"name": "Soulweaver Gloves",
+"trigger": "floor:6",
+"rate": 2.9493
+},
+{
+"category": "Dungeons",
+"source": "Floor 6",
+"name": "Necromancer Lord Helmet",
+"trigger": "floor:6",
+"rate": 3.9882
+},
+{
+"category": "Dungeons",
+"source": "Floor 6",
+"name": "Sadan's Brooch",
+"trigger": "floor:6",
+"rate": 4.3425
+},
+{
+"category": "Dungeons",
+"source": "Floor 6",
+"name": "Necromancer Lord Boots",
+"trigger": "floor:6",
+"rate": 6.5644
+},
+{
+"category": "Dungeons",
+"source": "Floor 6",
+"name": "Swarm 1",
+"trigger": "floor:6",
+"rate": 19.1287
+},
+{
+"category": "Dungeons",
+"source": "Floor 6",
+"name": "Giant Tooth",
+"trigger": "floor:6",
+"rate": 6.7631
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Implosion",
+"trigger": "floor:7",
+"rate": 0.2781
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Shadow Warp",
+"trigger": "floor:7",
+"rate": 0.2781
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Wither Shield",
+"trigger": "floor:7",
+"rate": 0.2781
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Necron's Handle",
+"trigger": "floor:7",
+"rate": 0.2003
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Dark Claymore",
+"trigger": "floor:7",
+"rate": 0.1181
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Auto Recombobulator",
+"trigger": "floor:7",
+"rate": 1.1116
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Fifth Master Star",
+"trigger": "floor:7",
+"rate": 0.4185
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Wither Chestplate",
+"trigger": "floor:7",
+"rate": 1.1882
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "One For All 1",
+"trigger": "floor:7",
+"rate": 1.2881
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Wither Leggings",
+"trigger": "floor:7",
+"rate": 5.8363
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Wither Cloak Sword",
+"trigger": "floor:7",
+"rate": 9.2778
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Wither Blood",
+"trigger": "floor:7",
+"rate": 9.7425
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Wither Helmet",
+"trigger": "floor:7",
+"rate": 9.7425
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Thunderlord 7",
+"trigger": "floor:7",
+"rate": 0.4247
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Soul Eater 1",
+"trigger": "floor:7",
+"rate": 17.2611
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Wither Boots",
+"trigger": "floor:7",
+"rate": 11.0141
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Wither Catalyst",
+"trigger": "floor:7",
+"rate": 9.5306
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Precursor Gear",
+"trigger": "floor:7",
+"rate": 27.8164
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Goldor the Fish",
+"trigger": "floor:7",
+"rate": 5.989
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Maxor the Fish",
+"trigger": "floor:7",
+"rate": 5.989
+},
+{
+"category": "Dungeons",
+"source": "Floor 7",
+"name": "Storm the Fish",
+"trigger": "floor:7",
+"rate": 5.989
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Ananke Shard",
+"trigger": "kuudra",
+"rate": 0.05
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Hellstorm Wand",
+"trigger": "kuudra",
+"rate": 0.1
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Tormentor",
+"trigger": "kuudra",
+"rate": 0.1
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Ananke Feather",
+"trigger": "kuudra",
+"rate": 0.36
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Burning Kuudra Core",
+"trigger": "kuudra",
+"rate": 0.51
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Hollow Wand",
+"trigger": "kuudra",
+"rate": 0.72
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Aurora Staff",
+"trigger": "kuudra",
+"rate": 0.72
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Mandraa",
+"trigger": "kuudra",
+"rate": 1.23
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Molten Belt",
+"trigger": "kuudra",
+"rate": 1.23
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Molten Bracelet",
+"trigger": "kuudra",
+"rate": 1.23
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Molten Cloak",
+"trigger": "kuudra",
+"rate": 1.23
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Molten Necklace",
+"trigger": "kuudra",
+"rate": 1.23
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Aurora Boots",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Aurora Chestplate",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Aurora Leggings",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Aurora Helmet",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Crimson Boots",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Crimson Chestplate",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Crimson Helmet",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Crimson Leggings",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Fervor Boots",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Fervor Helmet",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Fervor Chestplate",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Fervor Leggings",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Hollow Boots",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Hollow Chestplate",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Hollow Helmet",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Hollow Leggings",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Terror Boots",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Terror Chestplate",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Terror Leggings",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Terror Helmet",
+"trigger": "kuudra",
+"rate": 2.96
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Inferno 1",
+"trigger": "kuudra",
+"rate": 0.38
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Fatal Tempo 1",
+"trigger": "kuudra",
+"rate": 0.22
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Dusty Travel Scroll to the Kuudra Skull",
+"trigger": "kuudra",
+"rate": 0.87
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Kuudra Mandible",
+"trigger": "kuudra",
+"rate": 1.75
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Wheel of Fate",
+"trigger": "kuudra",
+"rate": 2.68
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Strong Mana 5",
+"trigger": "kuudra",
+"rate": 9.62
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Hardened Mana 5",
+"trigger": "kuudra",
+"rate": 9.62
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Ferocious Mana 5",
+"trigger": "kuudra",
+"rate": 9.62
+},
+{
+"category": "Kuudra",
+"source": "Kuudra",
+"name": "Mana Vampire 5",
+"trigger": "kuudra",
+"rate": 9.62
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Fish Affinity Talisman",
+"trigger": "fish:water",
+"rate": 30.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Water Hydra Head",
+"trigger": "fish:water",
+"rate": 14.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Titanoboa Shed",
+"trigger": "fish:water",
+"rate": 0.2
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Snake Eyes",
+"trigger": "fish:water",
+"rate": 0.11
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Prince's Crown Jewel",
+"trigger": "fish:water",
+"rate": 0.25
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Rare Flying Fish",
+"trigger": "fish:water",
+"rate": 4.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Epic Flying Fish",
+"trigger": "fish:water",
+"rate": 2.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Legendary Flying Fish",
+"trigger": "fish:water",
+"rate": 0.5
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Emperors Skull",
+"trigger": "fish:water",
+"rate": 20.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Mound of Seagrass",
+"trigger": "fish:water",
+"rate": 2.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Vibrant Coral",
+"trigger": "fish:water",
+"rate": 0.5
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Baby Yeti",
+"trigger": "fish:water",
+"rate": 2.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "True Ice",
+"trigger": "fish:water",
+"rate": 1.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Walnut",
+"trigger": "fish:water",
+"rate": 10.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Lucky Hoof",
+"trigger": "fish:water",
+"rate": 1.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Deep Sea Orb",
+"trigger": "fish:water"
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Spooky Hook",
+"trigger": "fish:water",
+"rate": 1.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Vampire Fang",
+"trigger": "fish:water",
+"rate": 10.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Shredded Line",
+"trigger": "fish:water",
+"rate": 1.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Great White Shark Tooth",
+"trigger": "fish:water",
+"rate": 10.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Tiger Shark Tooth",
+"trigger": "fish:water",
+"rate": 10.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Blue Shark Tooth",
+"trigger": "fish:water",
+"rate": 10.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Nurse Shark Tooth",
+"trigger": "fish:water",
+"rate": 10.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Epic Megalodon",
+"trigger": "fish:water",
+"rate": 1.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Legendary Megalodon",
+"trigger": "fish:water",
+"rate": 1.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Ink Splat",
+"trigger": "fish:water",
+"rate": 4.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Broken Radar",
+"trigger": "fish:water",
+"rate": 1.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Edible Seaweed",
+"trigger": "fish:water",
+"rate": 0.1
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Octopus Tendril",
+"trigger": "fish:water",
+"rate": 0.1
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Troubled Bubble",
+"trigger": "fish:water",
+"rate": 0.2
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Tiki Mask",
+"trigger": "fish:water",
+"rate": 0.1
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Rabbit Hat",
+"trigger": "fish:water",
+"rate": 25.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Lucky Clover Core",
+"trigger": "fish:water",
+"rate": 0.66
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Squid Boots",
+"trigger": "fish:water",
+"rate": 1.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Distant Echo",
+"trigger": "fish:water",
+"rate": 1.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Isopod Husk",
+"trigger": "fish:water",
+"rate": 2.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Reinforced Netting",
+"trigger": "fish:water",
+"rate": 1.0
+},
+{
+"category": "Fishing",
+"source": "Water",
+"name": "Water Hyacinth",
+"trigger": "fish:water",
+"rate": 1.0
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Chain of End Times",
+"trigger": "fish:lava",
+"rate": 1.0
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Brimstone Handle",
+"trigger": "fish:lava",
+"rate": 0.5
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Burnt Texts",
+"trigger": "fish:lava",
+"rate": 0.25
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Radioactive Vial",
+"trigger": "fish:lava",
+"rate": 0.5
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Scuttler Shell",
+"trigger": "fish:lava",
+"rate": 0.1
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Severed Pincer",
+"trigger": "fish:lava",
+"rate": 0.2
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Flash 1",
+"trigger": "fish:lava",
+"rate": 1.5
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Taurus Helmet",
+"trigger": "fish:lava",
+"rate": 2.0
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Staff of the Volcano",
+"trigger": "fish:lava",
+"rate": 5.0
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Flaming Chestplate",
+"trigger": "fish:lava",
+"rate": 2.0
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Magmarizer 6",
+"trigger": "fish:lava",
+"rate": 0.5
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Charm 1",
+"trigger": "fish:lava",
+"rate": 1.0
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Fire Protection 6",
+"trigger": "fish:lava",
+"rate": 0.5
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Pitchin' Koi",
+"trigger": "fish:lava",
+"rate": 0.4
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Blade of the Volcano",
+"trigger": "fish:lava",
+"rate": 5.0
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Moogma Leggings",
+"trigger": "fish:lava",
+"rate": 2.0
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Slug Boots",
+"trigger": "fish:lava",
+"rate": 2.0
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Singed Powder",
+"trigger": "fish:lava",
+"rate": 1.0
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Seared Escargot",
+"trigger": "fish:lava",
+"rate": 4.0
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Fried Feather",
+"trigger": "fish:lava",
+"rate": 10.0
+},
+{
+"category": "Fishing",
+"source": "Lava",
+"name": "Magma Core",
+"trigger": "fish:lava",
+"rate": 0.5
+},
+{
+"category": "Mining",
+"source": "Crystal Nucleus",
+"name": "Divan's Alloy",
+"trigger": "nucleus",
+"rate": 0.0055336
+},
+{
+"category": "Mining",
+"source": "Crystal Nucleus",
+"name": "Quick Claw",
+"trigger": "nucleus",
+"rate": 0.0162754
+},
+{
+"category": "Mining",
+"source": "Crystal Nucleus",
+"name": "Recall Potion",
+"trigger": "nucleus",
+"rate": 0.081377
+},
+{
+"category": "Mining",
+"source": "Crystal Nucleus",
+"name": "Precious Pearl",
+"trigger": "nucleus",
+"rate": 0.1627541
+},
+{
+"category": "Mining",
+"source": "Crystal Nucleus",
+"name": "Claw Fossil",
+"trigger": "nucleus",
+"rate": 0.1627541
+},
+{
+"category": "Mining",
+"source": "Crystal Nucleus",
+"name": "Gemstone Mixture",
+"trigger": "nucleus",
+"rate": 0.2278557
+},
+{
+"category": "Mining",
+"source": "Crystal Nucleus",
+"name": "Fortune 4",
+"trigger": "nucleus",
+"rate": 0.2278557
+},
+{
+"category": "Mining",
+"source": "Crystal Nucleus",
+"name": "Jaderald",
+"trigger": "nucleus",
+"rate": 0.4719868
+},
+{
+"category": "Mining",
+"source": "Crystal Nucleus",
+"name": "Dwarven O's Gemstone Grahams",
+"trigger": "nucleus",
+"rate": 0.4719868
+},
+{
+"category": "Mining",
+"source": "Crystal Nucleus",
+"name": "Helix Fossil",
+"trigger": "nucleus",
+"rate": 1.3020325
+},
+{
+"category": "Mining",
+"source": "Crystal Nucleus",
+"name": "Lapidary 1",
+"trigger": "nucleus",
+"rate": 1.3010325
+},
+{
+"category": "Mining",
+"source": "Crystal Nucleus",
+"name": "Divan Fragment",
+"trigger": "nucleus",
+"rate": 1.9530487
+},
+{
+"category": "Mining",
+"source": "Crystal Nucleus",
+"name": "Pickonimbus 2000",
+"trigger": "nucleus",
+"rate": 3.2550812
+},
+{
+"category": "Mining",
+"source": "Crystal Nucleus",
+"name": "Flawless Gemstone",
+"trigger": "nucleus",
+"rate": 0.0923
+},
+{
+"category": "Mining",
+"source": "Corpses",
+"name": "Ice Cold 1",
+"trigger": "corpse",
+"rate": 6.55
+},
+{
+"category": "Mining",
+"source": "Corpses",
+"name": "Frozen Scute",
+"trigger": "corpse",
+"rate": 0.34
+},
+{
+"category": "Mining",
+"source": "Corpses",
+"name": "Dwarven O's Metallic Minis",
+"trigger": "corpse",
+"rate": 1.67
+},
+{
+"category": "Mining",
+"source": "Corpses",
+"name": "Caged Wisp",
+"trigger": "corpse",
+"rate": 1.83
+},
+{
+"category": "Mining",
+"source": "Corpses",
+"name": "Shattered Locket",
+"trigger": "corpse",
+"rate": 0.92
+},
+{
+"category": "Mining",
+"source": "Misc",
+"name": "Dwarven O's Block Bran",
+"trigger": "manual",
+"rate": 10.0
+},
+{
+"category": "Mining",
+"source": "Misc",
+"name": "Rare Scatha Pet",
+"trigger": "mob:scatha",
+"rate": 0.24
+},
+{
+"category": "Mining",
+"source": "Misc",
+"name": "Epic Scatha Pet",
+"trigger": "mob:scatha",
+"rate": 0.12
+},
+{
+"category": "Mining",
+"source": "Misc",
+"name": "Legendary Scatha Pet",
+"trigger": "mob:scatha",
+"rate": 0.04
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Epic Bal",
+"trigger": "mob:bal",
+"rate": 0.0126
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Legendary Bal",
+"trigger": "mob:bal",
+"rate": 0.005
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Common Enderman",
+"trigger": "mob:enderman",
+"rate": 0.05
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Uncommon Enderman",
+"trigger": "mob:enderman",
+"rate": 0.05
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Rare Enderman",
+"trigger": "mob:enderman",
+"rate": 0.1
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Epic Enderman",
+"trigger": "mob:enderman",
+"rate": 0.01
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Legendary Enderman",
+"trigger": "mob:enderman",
+"rate": 6e-05
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Epic Hound",
+"trigger": "manual",
+"rate": 0.003
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Legendary Hound",
+"trigger": "manual",
+"rate": 0.001
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Common Squid",
+"trigger": "mob:squid",
+"rate": 0.0139
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Uncommon Squid",
+"trigger": "mob:squid",
+"rate": 0.0105
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Rare Squid",
+"trigger": "mob:squid",
+"rate": 0.007
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Epic Squid",
+"trigger": "mob:squid",
+"rate": 0.0035
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Legendary Squid",
+"trigger": "mob:squid",
+"rate": 0.0017
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Legendary Rat",
+"trigger": "manual",
+"rate": 0.2
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Epic Magma Cube",
+"trigger": "mob:magma cube",
+"rate": 1.5
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Legendary Magma Cube",
+"trigger": "mob:magma cube",
+"rate": 0.4
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Epic Tarantula",
+"trigger": "mob:tarantula",
+"rate": 2.0
+},
+{
+"category": "Misc",
+"source": "Pets",
+"name": "Legendary Tarantula",
+"trigger": "mob:tarantula",
+"rate": 2.0
+},
+{
+"category": "Misc",
+"source": "Ender Dragons",
+"name": "Epic Ender Dragon",
+"trigger": "event:dragon"
+},
+{
+"category": "Misc",
+"source": "Ender Dragons",
+"name": "Legendary Ender Dragon",
+"trigger": "event:dragon"
+},
+{
+"category": "Misc",
+"source": "Ender Dragons",
+"name": "Dragon Horn",
+"trigger": "event:dragon",
+"rate": 30.0
+},
+{
+"category": "Misc",
+"source": "Ender Dragons",
+"name": "Aspect of the Dragon",
+"trigger": "event:dragon"
+},
+{
+"category": "Misc",
+"source": "Ender Dragons",
+"name": "Dragon Claw",
+"trigger": "event:dragon"
+},
+{
+"category": "Misc",
+"source": "Ender Dragons",
+"name": "Dragon Scale",
+"trigger": "event:dragon",
+"rate": 30.0
+},
+{
+"category": "Misc",
+"source": "Ender Dragons",
+"name": "Travel Scroll to Dragon's Nest",
+"trigger": "event:dragon",
+"rate": 35.0
+},
+{
+"category": "Misc",
+"source": "Endstone Protector",
+"name": "Tier Boost Core",
+"trigger": "event:golem",
+"rate": 0.2
+},
+{
+"category": "Misc",
+"source": "Endstone Protector",
+"name": "Legendary Golem",
+"trigger": "event:golem",
+"rate": 0.6
+},
+{
+"category": "Misc",
+"source": "Endstone Protector",
+"name": "Epic Golem",
+"trigger": "event:golem",
+"rate": 2.0
+},
+{
+"category": "Misc",
+"source": "Diana",
+"name": "Hilt of Revelations",
+"trigger": "diana",
+"rate": 0.25
+},
+{
+"category": "Misc",
+"source": "Diana",
+"name": "Crochet Tiger Plushie",
+"trigger": "diana",
+"rate": 0.05
+},
+{
+"category": "Misc",
+"source": "Diana",
+"name": "Cretan Urn",
+"trigger": "diana",
+"rate": 0.2
+},
+{
+"category": "Misc",
+"source": "Diana",
+"name": "Antique Remedies",
+"trigger": "diana",
+"rate": 0.35
+},
+{
+"category": "Misc",
+"source": "Diana",
+"name": "Dwarf Turtle Shelmet",
+"trigger": "diana",
+"rate": 0.35
+},
+{
+"category": "Misc",
+"source": "Diana",
+"name": "Daedalus Stick",
+"trigger": "diana",
+"rate": 0.04
+},
+{
+"category": "Misc",
+"source": "Diana",
+"name": "Minos Relic",
+"trigger": "diana",
+"rate": 0.02
+},
+{
+"category": "Misc",
+"source": "Diana",
+"name": "Brain Food",
+"trigger": "diana",
+"rate": 0.25
+},
+{
+"category": "Misc",
+"source": "Diana",
+"name": "Looting VII",
+"trigger": "diana",
+"rate": 0.5
+},
+{
+"category": "Misc",
+"source": "Diana",
+"name": "Chimera 1",
+"trigger": "diana",
+"rate": 1.0
+},
+{
+"category": "Misc",
+"source": "Diana",
+"name": "Fateful Stinger",
+"trigger": "diana",
+"rate": 1.5
+},
+{
+"category": "Misc",
+"source": "Diana",
+"name": "Manti-core",
+"trigger": "diana",
+"rate": 0.75
+},
+{
+"category": "Misc",
+"source": "Diana",
+"name": "Crown of Green",
+"trigger": "diana",
+"rate": 2.0
+},
+{
+"category": "Misc",
+"source": "Diana",
+"name": "Shimmering Wool",
+"trigger": "diana",
+"rate": 0.75
+},
+{
+"category": "Misc",
+"source": "Garden",
+"name": "Green Bandana",
+"trigger": "pest",
+"rate": 0.0878
+},
+{
+"category": "Misc",
+"source": "Garden",
+"name": "Atmospheric Filter",
+"trigger": "pest",
+"rate": 0.5
+},
+{
+"category": "Misc",
+"source": "Garden",
+"name": "Pesterminator 1",
+"trigger": "pest",
+"rate": 7.0
+},
+{
+"category": "Misc",
+"source": "Garden",
+"name": "Chirping Stereo",
+"trigger": "pest",
+"rate": 1.0
+},
+{
+"category": "Misc",
+"source": "Garden",
+"name": "Bookworm's Favorite Book",
+"trigger": "pest",
+"rate": 4.0
+},
+{
+"category": "Misc",
+"source": "Garden",
+"name": "Squeaky Mousemat",
+"trigger": "pest",
+"rate": 1.0
+},
+{
+"category": "Misc",
+"source": "Garden",
+"name": "Squeaky Toy",
+"trigger": "pest",
+"rate": 5.0
+},
+{
+"category": "Misc",
+"source": "Garden",
+"name": "Fire in a Bottle",
+"trigger": "pest",
+"rate": 2.0
+},
+{
+"category": "Misc",
+"source": "Garden",
+"name": "Beady Eyes",
+"trigger": "pest",
+"rate": 3.0
+},
+{
+"category": "Misc",
+"source": "Garden",
+"name": "Locust Larva",
+"trigger": "pest",
+"rate": 4.0
+},
+{
+"category": "Misc",
+"source": "Garden",
+"name": "Sunset 1",
+"trigger": "pest",
+"rate": 35.0
+},
+{
+"category": "Misc",
+"source": "Garden",
+"name": "Clipped Wings",
+"trigger": "pest",
+"rate": 2.0
+},
+{
+"category": "Misc",
+"source": "Garden",
+"name": "Wriggling Larva",
+"trigger": "pest",
+"rate": 1.0
+},
+{
+"category": "Misc",
+"source": "Garden",
+"name": "Mantid Claw",
+"trigger": "pest",
+"rate": 2.0
+},
+{
+"category": "Misc",
+"source": "Garden",
+"name": "Epic Slug",
+"trigger": "pest",
+"rate": 1.0
+},
+{
+"category": "Misc",
+"source": "Garden",
+"name": "Legendary Slug",
+"trigger": "pest",
+"rate": 0.2
+},
+{
+"category": "Misc",
+"source": "Arachne",
+"name": "Arachne's Helmet",
+"trigger": "event:arachne",
+"rate": 10.0
+},
+{
+"category": "Misc",
+"source": "Arachne",
+"name": "Arachne's Leggings",
+"trigger": "event:arachne",
+"rate": 10.0
+},
+{
+"category": "Misc",
+"source": "Arachne",
+"name": "Arachne's Chestplate",
+"trigger": "event:arachne",
+"rate": 10.0
+},
+{
+"category": "Misc",
+"source": "Arachne",
+"name": "Arachne's Boots",
+"trigger": "event:arachne",
+"rate": 10.0
+},
+{
+"category": "Misc",
+"source": "Arachne",
+"name": "Arachne's Fang",
+"trigger": "event:arachne",
+"rate": 10.0
+},
+{
+"category": "Misc",
+"source": "Arachne",
+"name": "Arachne's Necklace",
+"trigger": "event:arachne",
+"rate": 2.5
+},
+{
+"category": "Misc",
+"source": "Arachne",
+"name": "Arachne's Cloak",
+"trigger": "event:arachne",
+"rate": 2.5
+},
+{
+"category": "Misc",
+"source": "Arachne",
+"name": "Arachne's Belt",
+"trigger": "event:arachne",
+"rate": 2.5
+},
+{
+"category": "Misc",
+"source": "Arachne",
+"name": "Arachne's Gloves",
+"trigger": "event:arachne",
+"rate": 2.5
+},
+{
+"category": "Misc",
+"source": "Arachne",
+"name": "Arack",
+"trigger": "event:arachne",
+"rate": 25.0
+},
+{
+"category": "Misc",
+"source": "Combat",
+"name": "Epic Combat EXP Boost",
+"trigger": "manual",
+"rate": 0.002
+},
+{
+"category": "Misc",
+"source": "Combat",
+"name": "Rare Combat EXP Boost",
+"trigger": "manual",
+"rate": 0.01
+},
+{
+"category": "Misc",
+"source": "Combat",
+"name": "Runebook",
+"trigger": "manual",
+"rate": 0.1
+},
+{
+"category": "Misc",
+"source": "Enchanting",
+"name": "ANY Tier 6 Book",
+"trigger": "manual",
+"rate": 5.3191
+},
+{
+"category": "Misc",
+"source": "Enchanting",
+"name": "ANY Tier 7 Book",
+"trigger": "manual",
+"rate": 0.0263
+},
+{
+"category": "Misc",
+"source": "Enchanting",
+"name": "Guardian Pet",
+"trigger": "manual",
+"rate": 0.0263
+},
+{
+"category": "Misc",
+"source": "Shiny Pigs",
+"name": "Enchanted Baked Potato",
+"trigger": "manual",
+"rate": 0.48
+},
+{
+"category": "Misc",
+"source": "Shiny Pigs",
+"name": "Enchanted Cooked Porkchop",
+"trigger": "manual",
+"rate": 0.48
+},
+{
+"category": "Misc",
+"source": "Shiny Pigs",
+"name": "Farming For Dummies",
+"trigger": "manual",
+"rate": 4.8
+},
+{
+"category": "Misc",
+"source": "Shiny Pigs",
+"name": "Potato Spreading",
+"trigger": "manual",
+"rate": 1.44
+},
+{
+"category": "Misc",
+"source": "Shiny Pigs",
+"name": "Harvesting 6",
+"trigger": "manual",
+"rate": 0.96
+},
+{
+"category": "Misc",
+"source": "Shiny Pigs",
+"name": "Flying Pig",
+"trigger": "manual",
+"rate": 0.14
+},
+{
+"category": "Misc",
+"source": "Shiny Pigs",
+"name": "Blood God Crest",
+"trigger": "manual",
+"rate": 0.1
+},
+{
+"category": "Misc",
+"source": "Shiny Pigs",
+"name": "Potato Talisman",
+"trigger": "manual",
+"rate": 0.05
+}
+]
