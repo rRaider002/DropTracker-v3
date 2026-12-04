@@ -114,6 +114,20 @@ public final class Icons {
         seen.put(d.id(), stack.copyWithCount(1));
     }
 
+    private static final java.util.List<String> TIERS =
+            java.util.List.of("COMMON", "UNCOMMON", "RARE", "EPIC", "LEGENDARY", "MYTHIC", "DIVINE", "SPECIAL", "VERY_SPECIAL");
+
+    /** Item rarity from Hypixel's item list (higher = rarer), -1 if unknown. */
+    public static int tier(Drop d) {
+        String key = Names.key(d.name);
+        JsonObject e = api.get(key);
+        if (e == null || !e.has("tier")) {
+            var m = java.util.regex.Pattern.compile("^(common|uncommon|rare|epic|legendary|mythic) ").matcher(key);
+            return m.find() ? TIERS.indexOf(m.group(1).toUpperCase(Locale.ROOT)) : -1;
+        }
+        return TIERS.indexOf(e.get("tier").getAsString());
+    }
+
     public static ItemStack icon(Drop d) {
         ItemStack real = seen.get(d.id());
         if (real != null) return real;

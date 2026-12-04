@@ -32,6 +32,11 @@ public final class Mobs {
 
     private static final Map<String, LivingEntity> cache = new HashMap<>();
     private static Object level;
+    private static final java.util.Set<String> logged = new java.util.HashSet<>();
+
+    private static void fail(String what, Throwable t) {
+        if (logged.add(what)) DropTrackerMod.LOG.warn("[DropTracker] 3D mob failed: {}", what, t);
+    }
 
     public static boolean has(String source) { return TYPES.containsKey(source); }
 
@@ -41,9 +46,15 @@ public final class Mobs {
         if (mc.level != level) { cache.clear(); level = mc.level; }
         return cache.computeIfAbsent(source, s -> {
             try {
+                if (!logged.contains("created " + s)) DropTrackerMod.LOG.info("[DropTracker] creating mob for {}", s);
+                logged.add("created " + s);
                 EntityType<?> type = BuiltInRegistries.ENTITY_TYPE.getValue(Identifier.withDefaultNamespace(TYPES.get(s)));
-                return type.create(mc.level, EntitySpawnReason.LOAD) instanceof LivingEntity l ? l : null;
-            } catch (RuntimeException e) {
+                var made = type.create(mc.level, EntitySpawnReason.LOAD);
+                if (made instanceof LivingEntity l) return l;
+                fail("create " + s + " returned " + made, null);
+                return null;
+            } catch (Throwable e) {
+                fail("create " + s, e);
                 return null;
             }
         });
@@ -52,7 +63,10 @@ public final class Mobs {
     /** Draws the mob into the box; it slowly looks around, or at the mouse when it is close. */
     public static boolean draw(GuiGraphicsExtractor g, String source, int x1, int y1, int x2, int y2, int mouseX, int mouseY, boolean follow) {
         LivingEntity e = get(source);
-        if (e == null) return false;
+        if (e == null) {
+            if (Minecraft.getInstance().level == null) fail("no world loaded", null);
+            return false;
+        }
         float size = Math.max(e.getBbHeight(), e.getBbWidth() * 0.9f);
         int scale = Math.max(2, (int) ((y2 - y1) * 0.9f / size));
         float cx = (x1 + x2) / 2f, cy = (y1 + y2) / 2f;
@@ -68,7 +82,8 @@ public final class Mobs {
         try {
             InventoryScreen.extractEntityInInventoryFollowsMouse(g, x1, y1, x2, y2, scale, 0.0625f, mx, my, e);
             return true;
-        } catch (RuntimeException ex) {
+        } catch (Throwable ex) {
+            fail("draw " + source, ex);
             return false;
         }
     }

@@ -18,15 +18,18 @@ import net.minecraft.network.chat.Component;
 
 public class DropScreen extends Screen {
     private static final int ROW = 18, HEAD_ROW = 20, MOB_ROW = 30, SIDE = 128, HEAD = 62, FOOT = 28, CAT_H = 30,
-            BTN_W = 50, SORT_W = 76;
+            DROP_W = 150;
     private static final String[] FILTERS = {"All", "Missing", "Dropped"};
+    private static final String[] SORTS = {"Sheet order", "Rarest first", "Most common first", "Item rarity",
+            "Closest to drop", "Name A-Z"};
     private static final int C_TEXT = 0xFFEEEEF4, C_MUTED = 0xFF8C8CA0, C_DIM = 0xFF5A5A6E, C_BORDER = 0xFF33334A,
             C_ACCENT = 0xFFFFC832, C_ACCENT2 = 0xFFFF8A2A, C_GREEN = 0xFF5CFF7A, C_GROUP = 0xFFFF5A5A;
 
     // static: the menu remembers its state while the game is running
     private static String category, search = "";
     private static int filter;
-    private static boolean rarestFirst;
+    private static int sort;
+    private boolean dropdown;
     private static double scroll;
     private static final Set<String> collapsed = new HashSet<>();
 
@@ -53,8 +56,13 @@ public class DropScreen extends Screen {
     private int barX() { return px + pw - 10; }
     private int toolY() { return py + 38; }
     private int footY() { return py + ph - 22; }
-    private int sortX() { return listR() - SORT_W; }
-    private int filterX(int i) { return sortX() - 6 - (FILTERS.length - i) * (BTN_W + 2); }
+    private int dropX() { return listR() - DROP_W; }
+    private int menuY() { return toolY() + 16; }
+    private int menuRows() { return FILTERS.length + SORTS.length; }
+    private int menuH() { return 4 + 12 + FILTERS.length * 13 + 6 + 12 + SORTS.length * 13 + 4; }
+    private int optionY(int i) {
+        return i < FILTERS.length ? menuY() + 16 + i * 13 : menuY() + 16 + FILTERS.length * 13 + 18 + (i - FILTERS.length) * 13;
+    }
 
     private static String group(Drop d) { return d.category + "|" + d.source; }
 
@@ -66,7 +74,7 @@ public class DropScreen extends Screen {
         py = 6;
         if (opened == 0) opened = System.currentTimeMillis();
 
-        EditBox box = new EditBox(font, listX() + 2, toolY() + 1, Math.max(50, filterX(0) - 10 - listX()), 14, Component.literal("Search"));
+        EditBox box = new EditBox(font, listX() + 2, toolY() + 1, Math.max(50, dropX() - 10 - listX()), 14, Component.literal("Search"));
         box.setHint(Component.literal("Search drops..."));
         box.setBordered(false);
         box.setValue(search);
@@ -104,8 +112,16 @@ public class DropScreen extends Screen {
         }
         lines = new ArrayList<>();
         int y = 0;
-        if (rarestFirst) {
-            shown.sort(Comparator.comparingDouble(d -> tracker.rate(d) == null ? 1000 : tracker.rate(d)));
+        if (sort != 0) {
+            Comparator<Drop> c = switch (sort) {
+                case 1 -> Comparator.comparingDouble(d -> tracker.rate(d) == null ? 1000 : tracker.rate(d));
+                case 2 -> Comparator.comparingDouble(d -> tracker.rate(d) == null ? -1 : -tracker.rate(d));
+                case 3 -> Comparator.<Drop>comparingInt(d -> -Icons.tier(d))
+                        .thenComparingDouble(d -> tracker.rate(d) == null ? 1000 : tracker.rate(d));
+                case 4 -> Comparator.comparingDouble(d -> tracker.progress(d) == null ? 1 : -tracker.progress(d));
+                default -> Comparator.comparing(d -> d.name.toLowerCase(Locale.ROOT));
+            };
+            shown.sort(c);
             for (Drop d : shown) { lines.add(new Line(null, d, y, ROW)); y += ROW; }
         } else {
             String last = null;
@@ -185,7 +201,8 @@ public class DropScreen extends Screen {
         footer(g);
 
         super.extractRenderState(g, mouseX, mouseY, delta);
-        if (hovered != null) tooltip(g, hovered);
+        if (dropdown) dropdownMenu(g);
+        else if (hovered != null) tooltip(g, hovered);
     }
 
     private void header(GuiGraphicsExtractor g, long now) {
@@ -237,12 +254,34 @@ public class DropScreen extends Screen {
     }
 
     private void toolbar(GuiGraphicsExtractor g) {
-        int sx = listX(), sw = filterX(0) - 6 - listX();
+        int sx = listX(), sw = dropX() - 6 - listX();
         boolean focus = in(mouseX, mouseY, sx, toolY() - 2, sw, 16) || !search.isEmpty();
         g.fill(sx, toolY() - 2, sx + sw, toolY() + 14, 0xFF101018);
         g.outline(sx, toolY() - 2, sw, 16, focus ? 0xFF7070A0 : C_BORDER);
-        for (int i = 0; i < FILTERS.length; i++) button(g, filterX(i), toolY() - 2, BTN_W, FILTERS[i], filter == i, "f" + i);
-        button(g, sortX(), toolY() - 2, SORT_W, rarestFirst ? "⬇ Rarest" : "☰ Sheet order", true, "sort");
+        String label = "☰ " + FILTERS[filter] + " · " + SORTS[sort];
+        label = font.plainSubstrByWidth(label, DROP_W - 18);
+        button(g, dropX(), toolY() - 2, DROP_W, "", dropdown || filter != 0 || sort != 0, "drop");
+        g.text(font, label, dropX() + 6, toolY() + 2, C_TEXT, true);
+        g.text(font, dropdown ? "▲" : "▼", dropX() + DROP_W - 11, toolY() + 2, C_TEXT, false);
+    }
+
+    private void dropdownMenu(GuiGraphicsExtractor g) {
+        int x = dropX(), y = menuY(), w = DROP_W, h = menuH();
+        g.fill(x + 3, y + 3, x + w + 3, y + h + 3, 0x80000000);
+        g.fillGradient(x, y, x + w, y + h, 0xFA20202C, 0xFA14141C);
+        g.outline(x, y, w, h, C_ACCENT);
+        g.text(font, "§lSHOW", x + 8, y + 5, C_DIM, false);
+        g.text(font, "§lSORT BY", x + 8, menuY() + 16 + FILTERS.length * 13 + 6, C_DIM, false);
+        for (int i = 0; i < menuRows(); i++) {
+            int oy = optionY(i);
+            boolean sel = i < FILTERS.length ? filter == i : sort == i - FILTERS.length;
+            boolean over = in(mouseX, mouseY, x + 2, oy, w - 4, 13);
+            float h2 = ease("opt" + i, over, 18);
+            if (h2 > 0.01) g.fill(x + 2, oy, x + w - 2, oy + 13, alpha(0x40FFFFFF, h2));
+            if (sel) g.fill(x + 2, oy + 2, x + 4, oy + 11, C_ACCENT);
+            String text = i < FILTERS.length ? FILTERS[i] : SORTS[i - FILTERS.length];
+            g.text(font, (sel ? "● " : "○ ") + text, x + 8, oy + 3, sel ? C_ACCENT : C_TEXT, false);
+        }
     }
 
     private Drop list(GuiGraphicsExtractor g, long now) {
@@ -259,7 +298,7 @@ public class DropScreen extends Screen {
         for (Line line : lines) {
             int ly = top + line.top() - (int) scroll, lh = line.height();
             if (ly + lh < top || ly > bot) continue;
-            boolean over = mouseX >= lx && mouseX < lr && mouseY >= Math.max(ly, top) && mouseY < Math.min(ly + lh, bot);
+            boolean over = !dropdown && mouseX >= lx && mouseX < lr && mouseY >= Math.max(ly, top) && mouseY < Math.min(ly + lh, bot);
             float h = ease(line.drop() == null ? line.group() : line.drop(), over, 16);
 
             if (line.drop() == null) {
@@ -449,15 +488,27 @@ public class DropScreen extends Screen {
         double mx = event.x(), my = event.y();
         draggingBar = false;
 
+        if (in(mx, my, dropX(), toolY() - 2, DROP_W, 16)) { dropdown = !dropdown; return true; }
+        if (dropdown) {
+            for (int i = 0; i < menuRows(); i++) {
+                if (!in(mx, my, dropX() + 2, optionY(i), DROP_W - 4, 13)) continue;
+                if (i < FILTERS.length) filter = i;
+                else sort = i - FILTERS.length;
+                scroll = 0;
+                rebuild();
+                return true;
+            }
+            dropdown = false;
+            if (in(mx, my, dropX(), menuY(), DROP_W, menuH())) return true;
+            return true;
+        }
+
         int y = listTop();
         for (String c : categories()) {
             if (in(mx, my, px + 4, y, SIDE - 2, CAT_H - 2)) { category = c; scroll = 0; rebuild(); return true; }
             y += CAT_H;
         }
-        for (int i = 0; i < FILTERS.length; i++) {
-            if (in(mx, my, filterX(i), toolY() - 2, BTN_W, 16)) { filter = i; scroll = 0; rebuild(); return true; }
-        }
-        if (in(mx, my, sortX(), toolY() - 2, SORT_W, 16)) { rarestFirst = !rarestFirst; scroll = 0; rebuild(); return true; }
+
         if (in(mx, my, px + 118, footY(), 66, 16)) { minecraft.gui.setScreen(new MoveHudScreen(this)); return true; }
         if (in(mx, my, px + 188, footY(), 62, 16)) { minecraft.gui.setScreen(new ConfigScreen(this)); return true; }
         if (maxScroll() > 0 && in(mx, my, barX() - 3, listTop(), 9, listBottom() - listTop())) {
