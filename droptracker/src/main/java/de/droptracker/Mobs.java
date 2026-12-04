@@ -5,28 +5,30 @@ import java.util.Map;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.screens.inventory.InventoryScreen;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.EntitySpawnReason;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
 
 /** Small 3D mobs for group headers. */
 public final class Mobs {
-    private static final Map<String, EntityType<?>> TYPES = Map.ofEntries(
-            Map.entry("Revenant Horror", EntityType.ZOMBIE),
-            Map.entry("Tarantula Broodfather", EntityType.SPIDER),
-            Map.entry("Sven Packmaster", EntityType.WOLF),
-            Map.entry("Voidgloom Seraph", EntityType.ENDERMAN),
-            Map.entry("Inferno Demonlord", EntityType.BLAZE),
-            Map.entry("Arachne", EntityType.CAVE_SPIDER),
-            Map.entry("Endstone Protector", EntityType.IRON_GOLEM),
-            Map.entry("Shiny Pigs", EntityType.PIG),
-            Map.entry("Water", EntityType.GUARDIAN),
-            Map.entry("Lava", EntityType.MAGMA_CUBE),
-            Map.entry("Kuudra", EntityType.MAGMA_CUBE),
-            Map.entry("Corpses", EntityType.SKELETON),
-            Map.entry("Garden", EntityType.SILVERFISH),
-            Map.entry("Floor 7", EntityType.WITHER_SKELETON),
-            Map.entry("Combat", EntityType.ZOMBIE));
+    private static final Map<String, String> TYPES = Map.ofEntries(
+            Map.entry("Revenant Horror", "zombie"),
+            Map.entry("Tarantula Broodfather", "spider"),
+            Map.entry("Sven Packmaster", "wolf"),
+            Map.entry("Voidgloom Seraph", "enderman"),
+            Map.entry("Inferno Demonlord", "blaze"),
+            Map.entry("Arachne", "cave_spider"),
+            Map.entry("Endstone Protector", "iron_golem"),
+            Map.entry("Shiny Pigs", "pig"),
+            Map.entry("Water", "guardian"),
+            Map.entry("Lava", "magma_cube"),
+            Map.entry("Kuudra", "magma_cube"),
+            Map.entry("Corpses", "skeleton"),
+            Map.entry("Garden", "silverfish"),
+            Map.entry("Floor 7", "wither_skeleton"),
+            Map.entry("Combat", "zombie"));
 
     private static final Map<String, LivingEntity> cache = new HashMap<>();
     private static Object level;
@@ -39,7 +41,8 @@ public final class Mobs {
         if (mc.level != level) { cache.clear(); level = mc.level; }
         return cache.computeIfAbsent(source, s -> {
             try {
-                return TYPES.get(s).create(mc.level, EntitySpawnReason.LOAD) instanceof LivingEntity l ? l : null;
+                EntityType<?> type = BuiltInRegistries.ENTITY_TYPE.getValue(Identifier.withDefaultNamespace(TYPES.get(s)));
+                return type.create(mc.level, EntitySpawnReason.LOAD) instanceof LivingEntity l ? l : null;
             } catch (RuntimeException e) {
                 return null;
             }

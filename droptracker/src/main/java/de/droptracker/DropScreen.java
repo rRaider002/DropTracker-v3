@@ -67,7 +67,7 @@ public class DropScreen extends Screen {
         if (opened == 0) opened = System.currentTimeMillis();
 
         EditBox box = new EditBox(font, listX() + 2, toolY() + 1, Math.max(50, filterX(0) - 10 - listX()), 14, Component.literal("Search"));
-        box.setHint(Component.literal("§8🔍 Search drops..."));
+        box.setHint(Component.literal("Search drops..."));
         box.setBordered(false);
         box.setValue(search);
         box.setResponder(s -> { search = s; scroll = 0; rebuild(); });

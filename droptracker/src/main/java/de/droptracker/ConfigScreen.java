@@ -116,9 +116,14 @@ public class ConfigScreen extends Screen {
         if (armed != null && System.currentTimeMillis() > armedUntil) armed = null;
 
         g.fill(0, 0, width, height, 0xA0000000);
-        g.fill(px, py, px + pw, py + ph, 0xF2141419);
+        g.fillGradient(px, py, px + pw, py + ph, 0xF61B1B26, 0xF60C0C12);
         g.outline(px, py, pw, ph, C_BORDER);
-        g.text(font, "§lDROP TRACKER SETTINGS", px + 12, py + 10, C_ACCENT, true);
+        for (int x = px + 1; x < px + pw - 1; x += 2) {
+            float t = (float) (x - px) / pw;
+            int gg = (int) (0xC8 + (0x8A - 0xC8) * t), b = (int) (0x32 + (0x2A - 0x32) * t);
+            g.fill(x, py, Math.min(x + 2, px + pw - 1), py + 1, 0xFFFF0000 | gg << 8 | b);
+        }
+        g.text(font, "§l⚙ DROP TRACKER SETTINGS", px + 12, py + 10, C_ACCENT, true);
         g.fill(px + 12, py + 22, px + pw - 12, py + 23, C_BORDER);
 
         String hoverHelp = null;
