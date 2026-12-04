@@ -41,13 +41,13 @@ public final class Icons {
 
     /** Icons for categories and groups: SkyBlock id (textured by FurfSky via Catharsis) + vanilla fallback. */
     private static final Map<String, String[]> GROUPS = Map.ofEntries(
-            Map.entry("All", new String[] {"", "nether_star"}),
-            Map.entry("Slayers", new String[] {"", "diamond_sword"}),
-            Map.entry("Dungeons", new String[] {"", "wither_skeleton_skull"}),
-            Map.entry("Kuudra", new String[] {"KUUDRA_MANDIBLE", "magma_cream"}),
-            Map.entry("Fishing", new String[] {"", "fishing_rod"}),
-            Map.entry("Mining", new String[] {"", "diamond_pickaxe"}),
-            Map.entry("Misc", new String[] {"", "chest"}),
+            Map.entry("All", new String[] {"RECOMBOBULATOR_3000", "nether_star"}),
+            Map.entry("Slayers", new String[] {"MADDOX_BATPHONE", "zombie_head"}),
+            Map.entry("Dungeons", new String[] {"SPIRIT_LEAP", "wither_skeleton_skull"}),
+            Map.entry("Kuudra", new String[] {"BURNING_KUUDRA_CORE", "magma_cream"}),
+            Map.entry("Fishing", new String[] {"ROD_OF_THE_SEA", "fishing_rod"}),
+            Map.entry("Mining", new String[] {"DIVAN_DRILL", "diamond_pickaxe"}),
+            Map.entry("Misc", new String[] {"BOOSTER_COOKIE", "cookie"}),
             Map.entry("Revenant Horror", new String[] {"REVENANT_FLESH", "zombie_head"}),
             Map.entry("Tarantula Broodfather", new String[] {"TARANTULA_WEB", "cobweb"}),
             Map.entry("Sven Packmaster", new String[] {"WOLF_TOOTH", "bone"}),
