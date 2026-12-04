@@ -121,9 +121,12 @@ public class DropScreen extends Screen {
                 case 4 -> Comparator.comparingDouble(d -> tracker.progress(d) == null ? 1 : -tracker.progress(d));
                 default -> Comparator.comparing(d -> d.name.toLowerCase(Locale.ROOT));
             };
-            shown.sort(c);
-            for (Drop d : shown) { lines.add(new Line(null, d, y, ROW)); y += ROW; }
-        } else {
+            // sort inside each group, groups keep their sheet order
+            Map<String, Integer> order = new HashMap<>();
+            for (Drop d : shown) order.putIfAbsent(group(d), order.size());
+            shown.sort(Comparator.<Drop>comparingInt(d -> order.get(group(d))).thenComparing(c));
+        }
+        {
             String last = null;
             for (Drop d : shown) {
                 String g = group(d);
